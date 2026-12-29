@@ -15,3 +15,4 @@ PENTING:
 - Login/password di aplikasi ini hanya pengunci sisi browser, bukan keamanan server.
 - Untuk akses online bersama, unggah file ke hosting dan sambungkan database/auth/storage (misalnya Supabase) dengan aturan keamanan yang benar.
 - Tanggal Hijriah dibiarkan untuk diverifikasi sesuai penetapan setempat.
+- cover-whatsapp.jpg
