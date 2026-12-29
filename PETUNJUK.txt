@@ -1,0 +1,17 @@
+PAKET WEBSITE DKM–IRMATA (SATU PAKET)
+Isi:
+- index.html: beranda kegiatan, galeri foto, dan aplikasi laporan keuangan dalam satu halaman.
+- Laporan keuangan: tabel donatur khusus, pra-usaha RW 08, swadaya RT 19–22, pengeluaran, rekapitulasi, pengesahan, pengaturan password, dan cetak/simpan PDF melalui fitur cetak browser.
+- Galeri: 10 slot unggah foto.
+
+CARA MEMBUKA:
+1. Ekstrak ZIP.
+2. Buka folder Website_DKM_IRMATA_Lengkap.
+3. Buka index.html melalui Chrome di HP atau komputer.
+
+PENTING:
+- Ini paket website statis. Belum dipasang/di-hosting online.
+- Foto galeri dan data laporan disimpan di browser/perangkat yang digunakan; belum tersinkron ke perangkat lain.
+- Login/password di aplikasi ini hanya pengunci sisi browser, bukan keamanan server.
+- Untuk akses online bersama, unggah file ke hosting dan sambungkan database/auth/storage (misalnya Supabase) dengan aturan keamanan yang benar.
+- Tanggal Hijriah dibiarkan untuk diverifikasi sesuai penetapan setempat.
